@@ -5,6 +5,7 @@
 const translations = {
   en: {
     // Nav
+    "nav.brand": "Duong Tran Xuan",
     "nav.home": "Home",
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -16,6 +17,7 @@ const translations = {
     // Hero
     "hero.status": "Technical Leader @ PTHub & Brew Monster Studio",
     "hero.greeting": "Hi, I'm",
+    "hero.name": "Duong Tran Xuan",
     "hero.description": "Seasoned Technology Leader & Full-Stack Architect with <strong>10+ years of experience</strong> architecting AI enterprise platforms, Gov-Tech solutions (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), Apple Vision Pro spatial apps, and global game backends (Korea, Israel, Australia).",
     "hero.btn_projects": "Explore Featured Work",
     "hero.btn_contact": "Contact Me",
@@ -25,6 +27,7 @@ const translations = {
     "hero.stat_rate": "Delivery Rate",
 
     // Profile Card
+    "profile.name": "Duong Tran Xuan",
     "profile.role": "Technical Leader & CTO",
     "profile.edu": "BE in Math & Computer Science",
 
@@ -105,11 +108,15 @@ const translations = {
     "contact.subject_ph": "e.g. Technical Leadership Opportunity",
     "contact.msg_label": "Message",
     "contact.msg_ph": "Tell me about your project or opportunity...",
-    "contact.btn_send": "Send Message"
+    "contact.btn_send": "Send Message",
+
+    // Footer
+    "footer.copy": "&copy; 2026 Duong Tran Xuan. All rights reserved. Architected with modern Web Standards."
   },
 
   vi: {
     // Nav
+    "nav.brand": "Trần Xuân Dương",
     "nav.home": "Trang chủ",
     "nav.about": "Giới thiệu",
     "nav.skills": "Kỹ năng",
@@ -121,6 +128,7 @@ const translations = {
     // Hero
     "hero.status": "Technical Leader @ PTHub & Brew Monster Studio",
     "hero.greeting": "Xin chào, tôi là",
+    "hero.name": "Trần Xuân Dương",
     "hero.description": "Chuyên gia Kỹ thuật & Kiến trúc sư Hệ thống với <strong>hơn 10 năm kinh nghiệm</strong> xây dựng nền tảng AI doanh nghiệp, giải pháp Chuyển đổi số Chính phủ (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), ứng dụng không gian Apple Vision Pro và hệ thống Game quốc tế (Hàn Quốc, Israel, Úc).",
     "hero.btn_projects": "Xem Dự án Nổi bật",
     "hero.btn_contact": "Liên hệ Ngay",
@@ -130,6 +138,7 @@ const translations = {
     "hero.stat_rate": "Tỷ lệ Hoàn thành",
 
     // Profile Card
+    "profile.name": "Trần Xuân Dương",
     "profile.role": "Technical Leader & CTO",
     "profile.edu": "Kỹ sư Toán - Tin Học",
 
@@ -210,6 +219,9 @@ const translations = {
     "contact.subject_ph": "Ví dụ: Trao đổi Cơ hội Quản lý Kỹ thuật / CTO",
     "contact.msg_label": "Nội dung Tin nhắn",
     "contact.msg_ph": "Mô tả ngắn về nhu cầu hợp tác hoặc dự án của bạn...",
-    "contact.btn_send": "Gửi Tin Nhắn"
+    "contact.btn_send": "Gửi Tin Nhắn",
+
+    // Footer
+    "footer.copy": "&copy; 2026 Trần Xuân Dương. All rights reserved. Architected with modern Web Standards."
   }
 };
