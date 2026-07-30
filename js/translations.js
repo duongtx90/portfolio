@@ -1,0 +1,215 @@
+/**
+ * Internationalization (i18n) Translations for EN & VIE
+ */
+
+const translations = {
+  en: {
+    // Nav
+    "nav.home": "Home",
+    "nav.about": "About",
+    "nav.skills": "Skills",
+    "nav.experience": "Experience",
+    "nav.projects": "Projects",
+    "nav.leadership": "Leadership",
+    "nav.contact": "Contact",
+
+    // Hero
+    "hero.status": "Technical Leader @ PTHub & Brew Monster Studio",
+    "hero.greeting": "Hi, I'm",
+    "hero.description": "Seasoned Technology Leader & Full-Stack Architect with <strong>10+ years of experience</strong> architecting AI enterprise platforms, Gov-Tech solutions (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), Apple Vision Pro spatial apps, and global game backends (Korea, Israel, Australia).",
+    "hero.btn_projects": "Explore Featured Work",
+    "hero.btn_contact": "Contact Me",
+    "hero.stat_years": "Years Experience",
+    "hero.stat_team": "Engineers Led",
+    "hero.stat_projects": "Enterprise Projects",
+    "hero.stat_rate": "Delivery Rate",
+
+    // Profile Card
+    "profile.role": "Technical Leader & CTO",
+    "profile.edu": "BE in Math & Computer Science",
+
+    // Executive Overview
+    "about.tag": "Executive Overview",
+    "about.title": "Engineering Enterprise AI & Global Systems",
+    "about.subtitle": "Delivering high-concurrency platforms across government agencies, international game studios, and spatial computing.",
+    "about.card1_title": "Government & AI Platforms",
+    "about.card1_desc": "Technical Leader driving Phú Thọ digital transformation, RAG Legal Assistant for Mặt trận Tổ quốc Việt Nam (VFF), and Smart Meeting Room solution (Audio Recording → Speech-to-Text → Automated Summary) for State Audit Office of Vietnam (Kiểm toán Nhà nước).",
+    "about.card2_title": "Global Game & Vision Pro Development",
+    "about.card2_desc": "Coded Apple Vision Pro (AVP) Spatial Application Grid Hero for TransnetBW (Germany), Codex AI Game (Australia & Gianty Vietnam), remote MMORPG servers for Korean publishers, and hypercasual game servers for Israeli clients.",
+    "about.card3_title": "CTO Leadership & Web3 Ecosystems",
+    "about.card3_desc": "Former CTO at VGS managing 15+ multi-disciplinary engineers across backend, blockchain, and Unity game development. Built multiplayer socket infrastructure (Nakama) and Web3 titles (Galaxy Survivor, Metamate, Plant Exodus).",
+    "about.card4_title": "Telecom & High-Concurrency Systems",
+    "about.card4_desc": "Directed telecom backend systems for VNPT & Metfone (Voice Brandname routing), Electronic Toll Collection (ETC), Smart OBU embedded systems at Elcom, and automated crypto trading bots.",
+
+    // Skills
+    "skills.tag": "Technical Stack",
+    "skills.title": "Core Technical Capabilities",
+    "skills.subtitle": "Proven frameworks, APIs, and real-time infrastructure mastered across enterprise and gaming domains.",
+    "skills.cat1": "Backend & Cloud Systems",
+    "skills.cat2": "AI, RAG & Speech Transcription",
+    "skills.cat3": "Vision Pro & Game Development",
+    "skills.cat4": "Frontend & Databases",
+
+    // Experience
+    "exp.tag": "Track Record",
+    "exp.title": "Professional Experience",
+    "exp.subtitle": "Chronological history of leadership positions and major enterprise deliveries.",
+    "exp.pthub_role": "Technical Leader",
+    "exp.pthub_desc": "Led digital transformation for Phú Thọ province. Built internal RAG Legal AI for Mặt trận Tổ quốc Việt Nam (VFF) and Smart Meeting platform (Audio Recording → Speech-to-Text → Automated Summary) for State Audit Office of Vietnam.",
+    "exp.brew_role": "Technical Leader",
+    "exp.brew_desc": "Coded Apple Vision Pro spatial app Grid Hero for TransnetBW (Germany), Codex AI Game for Australia (Gianty partner), Korean MMORPG backends, Israeli hypercasual game servers, and Doji VTO.",
+    "exp.vgs_role": "Chief Technology Officer (CTO)",
+    "exp.vgs_desc": "Managed a 15+ engineer team across backend, Web3, and Unity games. Built Nakama multiplayer socket servers for Galaxy Survivor, Metamate, and Plant Exodus.",
+    "exp.ivy_role": "Technical Director",
+    "exp.ivy_desc": "Directed telecom backend systems for VNPT and Metfone (Voice Brandname call routing, Vigame, Yowin).",
+
+    // Projects
+    "proj.tag": "Featured Portfolio",
+    "proj.title": "Enterprise Platforms & International Deliveries",
+    "proj.subtitle": "Real project showcases across government bodies, spatial computing, and global game publishers.",
+    "proj.tab_all": "All Projects",
+    "proj.tab_aigov": "AI & Gov-Tech",
+    "proj.tab_spatial": "Spatial & Global Games",
+    "proj.tab_telecom": "Telecom & Web3",
+    "proj.btn_view": "View Architecture",
+
+    // Leadership Highlights
+    "lead.tag": "Leadership Impact",
+    "lead.title": "Key Executive Strengths & Milestones",
+    "lead.subtitle": "Strategic leadership qualities engineered over a decade of hands-on delivery.",
+    "lead.card1_title": "Cross-Functional Team Building",
+    "lead.card1_desc": "Managed and mentored 15+ engineers across Backend, Mobile, Web3, and QA domains with a culture of clean architecture.",
+    "lead.card2_title": "Gov-Tech & National Trust",
+    "lead.card2_desc": "Proven experience delivering high-security government systems for Phú Thọ province, Mặt trận Tổ quốc Việt Nam, and State Audit Office.",
+    "lead.card3_title": "Vision Pro & Global Apps",
+    "lead.card3_desc": "Coded Apple Vision Pro Spatial Application for Germany (TransnetBW Grid Hero), Korean MMORPG backends, Israeli hypercasual studios, and Australian games.",
+    "lead.card4_title": "Scalable Architecture",
+    "lead.card4_desc": "Architected high-concurrency systems handling millions of requests for telecom providers (VNPT, Metfone) and Web3 Nakama socket servers.",
+
+    // Contact & Form
+    "contact.tag": "Get In Touch",
+    "contact.title": "Let's Build Something Great Together",
+    "contact.subtitle": "Open for CTO advisory, technical leadership opportunities, and high-impact enterprise collaborations.",
+    "contact.info_title": "Contact Information",
+    "contact.email_label": "Email Address",
+    "contact.phone_label": "Phone Number",
+    "contact.linkedin_label": "LinkedIn Profile",
+    "contact.location_label": "Office Location",
+    "contact.location_val": "5b, 55 Huynh Thuc Khang, Dong Da, Ha Noi, Vietnam",
+    "contact.edu_title": "Education & Certifications",
+    "contact.form_title": "Send a Message",
+    "contact.name_label": "Your Name",
+    "contact.name_ph": "e.g. John Doe",
+    "contact.email_ph": "e.g. john@example.com",
+    "contact.subject_label": "Subject",
+    "contact.subject_ph": "e.g. Technical Leadership Opportunity",
+    "contact.msg_label": "Message",
+    "contact.msg_ph": "Tell me about your project or opportunity...",
+    "contact.btn_send": "Send Message"
+  },
+
+  vi: {
+    // Nav
+    "nav.home": "Trang chủ",
+    "nav.about": "Giới thiệu",
+    "nav.skills": "Kỹ năng",
+    "nav.experience": "Kinh nghiệm",
+    "nav.projects": "Dự án",
+    "nav.leadership": "Năng lực",
+    "nav.contact": "Liên hệ",
+
+    // Hero
+    "hero.status": "Technical Leader @ PTHub & Brew Monster Studio",
+    "hero.greeting": "Xin chào, tôi là",
+    "hero.description": "Chuyên gia Kỹ thuật & Kiến trúc sư Hệ thống với <strong>hơn 10 năm kinh nghiệm</strong> xây dựng nền tảng AI doanh nghiệp, giải pháp Chuyển đổi số Chính phủ (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), ứng dụng không gian Apple Vision Pro và hệ thống Game quốc tế (Hàn Quốc, Israel, Úc).",
+    "hero.btn_projects": "Xem Dự án Nổi bật",
+    "hero.btn_contact": "Liên hệ Ngay",
+    "hero.stat_years": "Năm Kinh nghiệm",
+    "hero.stat_team": "Kỹ sư Đã Quản lý",
+    "hero.stat_projects": "Dự án Doanh nghiệp",
+    "hero.stat_rate": "Tỷ lệ Hoàn thành",
+
+    // Profile Card
+    "profile.role": "Technical Leader & CTO",
+    "profile.edu": "Kỹ sư Toán - Tin Học",
+
+    // Executive Overview
+    "about.tag": "Tóm tắt Năng lực Executive",
+    "about.title": "Kiến trúc Hệ thống AI Doanh nghiệp & Quốc tế",
+    "about.subtitle": "Cung cấp các nền tảng xử lý tải cao cho khối cơ quan chính phủ, studio game quốc tế và điện toán không gian (Spatial Computing).",
+    "about.card1_title": "Dự án AI & Khối Chính phủ",
+    "about.card1_desc": "Technical Leader dẫn dắt chuyển đổi số Phú Thọ, Trợ lý Pháp lý AI RAG cho Mặt trận Tổ quốc Việt Nam (VFF), và Giải pháp Phòng họp Thông minh (Ghi âm → Speech-to-Text → Tóm tắt cuộc họp) cho Kiểm toán Nhà nước.",
+    "about.card2_title": "Lập trình Vision Pro & Game Quốc tế",
+    "about.card2_desc": "Trực tiếp lập trình Ứng dụng Không gian Apple Vision Pro Grid Hero cho tập đoàn điện lực TransnetBW (Đức), Codex AI Game (Úc & Gianty VN), máy chủ MMORPG Hàn Quốc và Game Hypercasual Israel.",
+    "about.card3_title": "Lãnh đạo CTO & Hệ sinh thái Web3",
+    "about.card3_desc": "Nguyên CTO tại VGS quản lý 15+ kỹ sư đa chuyên môn (Backend, Blockchain, Unity Game). Xây dựng hạ tầng Socket server (Nakama) và game Web3 (Galaxy Survivor, Metamate, Plant Exodus).",
+    "about.card4_title": "Viễn thông & Hệ thống Xử lý Tải cao",
+    "about.card4_desc": "Định hướng phát triển hệ thống backend viễn thông VNPT & Metfone (Routing Voice Brandname), Thu phí tự động không dừng (ETC), thiết bị Smart OBU tại Elcom và Bot giao dịch Crypto tự động.",
+
+    // Skills
+    "skills.tag": "Năng lực Kỹ thuật",
+    "skills.title": "Kỹ năng & Công nghệ Cốt lõi",
+    "skills.subtitle": "Hệ thống ngôn ngữ, framework và hạ tầng thời gian thực được làm chủ qua 10+ năm thực chiến.",
+    "skills.cat1": "Backend & Hệ thống Cloud",
+    "skills.cat2": "AI, RAG & Nhận dạng Giọng nói",
+    "skills.cat3": "Lập trình Vision Pro & Game",
+    "skills.cat4": "Frontend & Cơ sở Dữ liệu",
+
+    // Experience
+    "exp.tag": "Hành trình Sự nghiệp",
+    "exp.title": "Kinh nghiệm Làm việc",
+    "exp.subtitle": "Lịch sử công tác và các vị trí quản lý kỹ thuật trọng yếu.",
+    "exp.pthub_role": "Technical Leader",
+    "exp.pthub_desc": "Quản lý dự án Chuyển đổi số tỉnh Phú Thọ. Phát triển Trợ lý AI Pháp lý RAG cho Mặt trận Tổ quốc Việt Nam (VFF) và Phòng họp thông minh (Ghi âm → Transcript → Tóm tắt) cho Kiểm toán Nhà nước.",
+    "exp.brew_role": "Technical Leader",
+    "exp.brew_desc": "Lập trình app Apple Vision Pro Grid Hero cho TransnetBW (Đức), Codex AI Game cho khách hàng Úc (đối tác Gianty), backend MMORPG Hàn Quốc, Game Hypercasual Israel và Doji VTO.",
+    "exp.vgs_role": "Chief Technology Officer (CTO)",
+    "exp.vgs_desc": "Quản lý đội ngũ 15+ kỹ sư Backend, Web3 & Unity. Xây dựng Nakama multiplayer socket server cho Galaxy Survivor, Metamate và Plant Exodus.",
+    "exp.ivy_role": "Technical Director",
+    "exp.ivy_desc": "Giám đốc Kỹ thuật mảng viễn thông VNPT & Metfone (Hệ thống Voice Brandname hàng triệu cuộc gọi, Vigame, Yowin).",
+
+    // Projects
+    "proj.tag": "Dự án Nổi bật",
+    "proj.title": "Sản phẩm Doanh nghiệp & Dự án Quốc tế",
+    "proj.subtitle": "Showcase thực tế các dự án phục vụ cơ quan nhà nước, ứng dụng Vision Pro và nhà phát hành game toàn cầu.",
+    "proj.tab_all": "Tất cả Dự án",
+    "proj.tab_aigov": "AI & Chính phủ",
+    "proj.tab_spatial": "Vision Pro & Game Quốc tế",
+    "proj.tab_telecom": "Viễn thông & Web3",
+    "proj.btn_view": "Xem Kiến trúc",
+
+    // Leadership Highlights
+    "lead.tag": "Dấu ấn Lãnh đạo",
+    "lead.title": "Năng lực Quản lý & Thành tựu Kỹ thuật",
+    "lead.subtitle": "Phẩm chất lãnh đạo chiến lược được tôi luyện qua hơn 1 thập kỷ thực chiến.",
+    "lead.card1_title": "Xây dựng Đội ngũ Đa chuyên môn",
+    "lead.card1_desc": "Đào tạo và quản lý 15+ kỹ sư Backend, Mobile, Web3 và QA với văn hóa kiến trúc chuẩn mực và tốc độ thực thi cao.",
+    "lead.card2_title": "Uy tín với Cơ quan Nhà nước",
+    "lead.card2_desc": "Kinh nghiệm thực chiến triển khai các hệ thống chính phủ bảo mật cao cho Tỉnh Phú Thọ, Mặt trận Tổ quốc Việt Nam và Kiểm toán Nhà nước.",
+    "lead.card3_title": "Lập trình Vision Pro & Khách hàng Quốc tế",
+    "lead.card3_desc": "Trực tiếp lập trình App Apple Vision Pro cho tập đoàn điện lực Đức (TransnetBW Grid Hero), Game MMORPG Hàn Quốc, Studio Hypercasual Israel và khách hàng Úc.",
+    "lead.card4_title": "Kiến trúc Tải cao Scalable",
+    "lead.card4_desc": "Thiết kế hệ thống xử lý hàng triệu request cho nhà mạng viễn thông (VNPT, Metfone) và Nakama Socket server game Web3.",
+
+    // Contact & Form
+    "contact.tag": "Liên hệ Công việc",
+    "contact.title": "Hợp tác & Xây dựng Dự án Lớn",
+    "contact.subtitle": "Sẵn sàng trao đổi về vị trí Quản lý Kỹ thuật (CTO/Tech Lead), Cố vấn Kiến trúc & Hợp tác Dự án Doanh nghiệp.",
+    "contact.info_title": "Thông tin Liên hệ",
+    "contact.email_label": "Địa chỉ Email",
+    "contact.phone_label": "Số Điện thoại",
+    "contact.linkedin_label": "Hồ sơ LinkedIn",
+    "contact.location_label": "Địa chỉ Làm việc",
+    "contact.location_val": "5b, 55 Huỳnh Thúc Kháng, Đống Đa, Hà Nội, Việt Nam",
+    "contact.edu_title": "Học vấn & Chứng chỉ",
+    "contact.form_title": "Gửi Tin nhắn Tương tác",
+    "contact.name_label": "Họ và Tên",
+    "contact.name_ph": "Ví dụ: Nguyễn Văn A",
+    "contact.email_ph": "Ví dụ: nguyenvana@example.com",
+    "contact.subject_label": "Tiêu đề Hợp tác",
+    "contact.subject_ph": "Ví dụ: Trao đổi Cơ hội Quản lý Kỹ thuật / CTO",
+    "contact.msg_label": "Nội dung Tin nhắn",
+    "contact.msg_ph": "Mô tả ngắn về nhu cầu hợp tác hoặc dự án của bạn...",
+    "contact.btn_send": "Gửi Tin Nhắn"
+  }
+};
