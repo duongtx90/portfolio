@@ -19,6 +19,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function setLanguage(lang) {
     document.documentElement.setAttribute('lang', lang);
+    document.title = lang === 'vi' 
+      ? 'Trần Xuân Dương | Head of Technology & CTO | AI & Real-Time Systems Architect' 
+      : 'Duong Tran Xuan | Head of Technology & CTO | AI & Real-Time Systems Architect';
 
     if (langToggleBtn) {
       const enSpan = langToggleBtn.querySelector('.lang-en');
@@ -82,13 +85,13 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typingElement) {
     const rolesMap = {
       en: [
-        'Technical Leader',
-        'Chief Technology Officer',
+        'Head of Technology @ XSolutions',
+        'Chief Technology Officer (CTO)',
         'AI & Real-Time Architect',
         'Apple Vision Pro & Game Dev'
       ],
       vi: [
-        'Quản lý Kỹ thuật (Tech Lead)',
+        'Trưởng phòng Công nghệ (XSolutions)',
         'Giám đốc Công nghệ (CTO)',
         'Kiến trúc sư AI & Real-Time',
         'Lập trình viên Vision Pro & Game'
@@ -104,6 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const activeLang = localStorage.getItem('portfolio-lang') || 'en';
       const roles = rolesMap[activeLang] || rolesMap.en;
       const currentRole = roles[roleIndex % roles.length];
+      if (charIndex > currentRole.length) charIndex = currentRole.length;
 
       if (isDeleting) {
         typingElement.textContent = currentRole.substring(0, charIndex - 1);

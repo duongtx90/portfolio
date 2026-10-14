@@ -24,7 +24,7 @@
         <div class="brand-avatar">
           <img src="assets/images/avatar.jpg" alt="Duong Tran Xuan">
         </div>
-        <span>Duong Tran Xuan</span>
+        <span data-i18n="nav.brand">Duong Tran Xuan</span>
       </a>
 
       <ul class="nav-menu">
@@ -62,16 +62,16 @@
       <div class="hero-grid">
         <div class="hero-content">
           <div class="hero-status">
-            <span class="status-dot"></span> <span data-i18n="hero.status">Technical Leader @ PTHub & Brew Monster Studio</span>
+            <span class="status-dot"></span> <span data-i18n="hero.status">Head of Technology @ XSolutions & CTO @ Brew Monster Studio</span>
           </div>
 
           <h1 class="hero-title">
-            <span data-i18n="hero.greeting">Hi, I'm</span> <span class="gradient-text">Duong Tran Xuan</span><br>
+            <span data-i18n="hero.greeting">Hi, I'm</span> <span class="gradient-text" data-i18n="hero.name">Duong Tran Xuan</span><br>
             <span class="typing-container"><span class="typing-text"></span></span>
           </h1>
 
           <p class="hero-description" data-i18n="hero.description">
-            Seasoned Technology Leader & Full-Stack Architect with <strong>10+ years of experience</strong> architecting AI enterprise platforms, Gov-Tech solutions (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), Apple Vision Pro spatial apps, and global game backends (Korea, Israel, Australia).
+            Seasoned Technology Leader & Full-Stack Architect with <strong>10+ years of experience</strong> leading Smart Logistics & ERP AI digital transformation at XSolutions, serving as CTO at Brew Monster Studio, and delivering Gov-Tech platforms (Phú Thọ, Mặt trận Tổ quốc Việt Nam, Kiểm toán Nhà nước), Apple Vision Pro spatial apps, and global gaming systems.
           </p>
 
           <div class="hero-actions">
@@ -110,8 +110,8 @@
               <img src="assets/images/avatar.jpg" alt="Duong Tran Xuan Headshot">
             </div>
             <div class="profile-info">
-              <h3>Duong Tran Xuan</h3>
-              <p data-i18n="profile.role">Technical Leader & CTO</p>
+              <h3 data-i18n="profile.name">Duong Tran Xuan</h3>
+              <p data-i18n="profile.role">Head of Technology & CTO</p>
               
               <div class="profile-details">
                 <div class="detail-item">
@@ -268,11 +268,34 @@
       </div>
 
       <div class="timeline">
+        <!-- XSolutions -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge" data-i18n="exp.xsolutions_badge" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.3);">Oct 2026 – Present (Active)</span>
+            <h3 class="timeline-title" data-i18n="exp.xsolutions_role">Head of Technology</h3>
+            <div class="timeline-company">XSolutions | Hanoi</div>
+            <div class="timeline-body">
+              <p data-i18n="exp.xsolutions_desc">Leading engineering teams solving complex Smart Logistics and enterprise ERP challenges integrated with AI for comprehensive digital transformation.</p>
+            </div>
+            <div class="timeline-tech-stack">
+              <span class="tag">Smart Logistics</span>
+              <span class="tag">ERP AI</span>
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </div>
+
         <!-- PTHub -->
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-badge">Jun 2025 – Present</span>
+            <span class="timeline-badge" data-i18n="exp.pthub_badge">Jun 2025 – Sep 2026</span>
             <h3 class="timeline-title" data-i18n="exp.pthub_role">Technical Leader</h3>
             <div class="timeline-company">PTHub | Hanoi</div>
             <div class="timeline-body">
@@ -295,13 +318,14 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-badge" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.3);">Jun 2021 – Present (Active)</span>
-            <h3 class="timeline-title" data-i18n="exp.brew_role">Technical Leader</h3>
+            <span class="timeline-badge" data-i18n="exp.brew_badge" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.3);">Jun 2021 – Present (Active)</span>
+            <h3 class="timeline-title" data-i18n="exp.brew_role">Chief Technology Officer (CTO)</h3>
             <div class="timeline-company">Brew Monster Studio | Hanoi</div>
             <div class="timeline-body">
-              <p data-i18n="exp.brew_desc">Coded Apple Vision Pro spatial app Grid Hero for TransnetBW (Germany), Codex AI Game for Australia (Gianty partner), Korean MMORPG backends, Israeli hypercasual game servers, and Doji VTO.</p>
+              <p data-i18n="exp.brew_desc">Serving as Chief Technology Officer (CTO), leading technical strategy and architecture. Coded Apple Vision Pro spatial app Grid Hero for TransnetBW (Germany), Codex AI Game for Australia (Gianty partner), Korean MMORPG backends, Israeli hypercasual game servers, and Doji VTO.</p>
             </div>
             <div class="timeline-tech-stack">
+              <span class="tag">Chief Technology Officer</span>
               <span class="tag">Apple Vision Pro App</span>
               <span class="tag">visionOS</span>
               <span class="tag">Node.js</span>
@@ -749,7 +773,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 Duong Tran Xuan. All rights reserved. Architected with modern Web Standards.</p>
+      <p data-i18n="footer.copy">&copy; 2026 Duong Tran Xuan. All rights reserved. Architected with modern Web Standards.</p>
     </div>
   </footer>
 

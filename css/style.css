@@ -357,7 +357,7 @@ body {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 4rem;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .hero-status {
@@ -390,10 +390,11 @@ body {
 }
 
 .hero-title {
-  font-size: 3rem;
+  font-size: clamp(2rem, 3.2vw, 3rem);
   font-weight: 900;
-  line-height: 1.2;
+  line-height: 1.25;
   margin-bottom: 1.5rem;
+  min-height: 2.5em;
 }
 
 /* ZERO LAYOUT SHIFT TYPING CONTAINER */
@@ -404,6 +405,7 @@ body {
   overflow: hidden;
   position: relative;
   margin-top: 0.15em;
+  white-space: nowrap;
 }
 
 .typing-text {
@@ -412,6 +414,7 @@ body {
   white-space: nowrap;
   animation: blink 0.75s step-end infinite;
   display: inline-block;
+  font-size: clamp(1.7rem, 2.7vw, 2.5rem);
 }
 
 @keyframes blink {
@@ -464,6 +467,7 @@ body {
 /* Profile Visual Card */
 .hero-visual {
   position: relative;
+  align-self: flex-start;
 }
 
 .profile-card {
