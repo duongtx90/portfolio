@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
       telecom: {
         title: 'VNPT & Metfone Voice Brandname System',
         tech: ['Node.js', 'Express', 'Linux', 'Redis', 'VueJS', 'Phaser3'],
-        desc: 'Directed backend development at IVY Tech for telecom giants VNPT and Metfone. Delivered Voice Brandname call routing platforms handling millions of calls and interactive portals (Vigame, Yowin).'
+        desc: 'Led backend development at IVY Tech for telecom giants VNPT and Metfone. Delivered Voice Brandname call routing platforms handling millions of calls and interactive portals (Vigame, Yowin).'
       }
     },
     vi: {
@@ -257,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
       telecom: {
         title: 'Hệ thống Viễn thông Voice Brandname VNPT & Metfone',
         tech: ['Node.js', 'Express', 'Linux', 'Redis', 'VueJS', 'Phaser3'],
-        desc: 'Giám đốc Kỹ thuật tại IVY Tech chỉ đạo phát triển hệ thống backend viễn thông cho VNPT và Metfone. Triển khai đài định tuyến Voice Brandname xử lý hàng triệu cuộc gọi cùng cổng game giải trí (Vigame, Yowin).'
+        desc: 'Technical Lead tại IVY Tech phụ trách phát triển hệ thống backend viễn thông cho VNPT và Metfone. Triển khai đài định tuyến Voice Brandname xử lý hàng triệu cuộc gọi cùng cổng game giải trí (Vigame, Yowin).'
       }
     }
   };

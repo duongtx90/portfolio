@@ -68,8 +68,10 @@ const translations = {
     "exp.brew_desc": "Serving as Chief Technology Officer (CTO), leading technical strategy and architecture. Coded Apple Vision Pro spatial app Grid Hero for TransnetBW (Germany), Codex AI Game for Australia (Gianty partner), Korean MMORPG backends, Israeli hypercasual game servers, and Doji VTO.",
     "exp.vgs_role": "Chief Technology Officer (CTO)",
     "exp.vgs_desc": "Managed a 15+ engineer team across backend, Web3, and Unity games. Built Nakama multiplayer socket servers for Galaxy Survivor, Metamate, and Plant Exodus.",
-    "exp.ivy_role": "Technical Director",
-    "exp.ivy_desc": "Directed telecom backend systems for VNPT and Metfone (Voice Brandname call routing, Vigame, Yowin).",
+    "exp.ivy_role": "Technical Lead",
+    "exp.ivy_desc": "Led telecom backend development for VNPT and Metfone (Voice Brandname call routing, Vigame, Yowin).",
+    "exp.vgc_role": "Technical Director",
+    "exp.vgc_desc": "Directed server architecture for MMORPG operations, optimizing load handling and game state synchronization.",
 
     // Projects
     "proj.tag": "Featured Portfolio",
@@ -184,8 +186,10 @@ const translations = {
     "exp.brew_desc": "Đảm nhiệm vai trò Giám đốc Công nghệ (CTO), định hướng chiến lược công nghệ và kiến trúc hệ thống. Trực tiếp lập trình app Apple Vision Pro Grid Hero cho TransnetBW (Đức), Codex AI Game cho khách hàng Úc (đối tác Gianty), backend MMORPG Hàn Quốc, Game Hypercasual Israel và Doji VTO.",
     "exp.vgs_role": "Chief Technology Officer (CTO)",
     "exp.vgs_desc": "Quản lý đội ngũ 15+ kỹ sư Backend, Web3 & Unity. Xây dựng Nakama multiplayer socket server cho Galaxy Survivor, Metamate và Plant Exodus.",
-    "exp.ivy_role": "Technical Director",
-    "exp.ivy_desc": "Giám đốc Kỹ thuật mảng viễn thông VNPT & Metfone (Hệ thống Voice Brandname hàng triệu cuộc gọi, Vigame, Yowin).",
+    "exp.ivy_role": "Technical Lead",
+    "exp.ivy_desc": "Technical Lead mảng viễn thông VNPT & Metfone (Hệ thống Voice Brandname hàng triệu cuộc gọi, Vigame, Yowin).",
+    "exp.vgc_role": "Technical Director",
+    "exp.vgc_desc": "Giám đốc Kỹ thuật phụ trách kiến trúc máy chủ vận hành game MMORPG, tối ưu khả năng chịu tải và đồng bộ trạng thái game.",
 
     // Projects
     "proj.tag": "Dự án Nổi bật",
